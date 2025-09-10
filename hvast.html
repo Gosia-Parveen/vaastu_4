@@ -1,0 +1,174 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet">
+    <title>Bootstrap Example</title>
+    <script defer src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"></script>
+    <style>
+
+        body {
+            font-family: fantasy;
+            background-color: #d4b1e8;
+        }
+
+      /* Navbar */
+              .navbarrr {
+                background-color: #6f3e9a;
+                display: flex;
+                justify-content: center;
+                position: fixed;
+                flex-wrap: wrap;
+                height: 80px;
+                width: 100%;
+                align-items: end;
+                top: 0;
+                left: 0;
+                z-index: 1000;
+            }
+
+              .navbarrr a {
+                font-size: 30px;
+                color: silver;
+            text-align: left;
+                padding: 12px 16px;
+                text-decoration: none;
+              }
+          
+            .navbarrr a:hover {
+                background-color: #a676c8;
+                color: gold;
+              }
+          
+              /* Content container */
+              .containerrr {
+                display: flex;
+                flex-wrap: wrap;           /* responsive wrapping */
+                justify-content: center;   /* centers items */
+                align-items: center;       /* aligns vertically */
+                padding: 120px 50px 50px;  /* push content below navbar */
+                gap: 40px;
+            }
+                  
+              .texttt {
+                max-width: 600px;
+                text-align: justify;
+            }
+        
+              .texttt h1 {
+                font-size: 25px;
+                color: #38215e;
+              }
+
+              .texttt h3 {
+                font-size: 20px;
+                color: #52239c;
+              }
+          
+              .texttt p{
+                font-size: 18px;
+                color: #713bc7;
+              }
+
+              .texttt li {
+                font-size: 18px;
+                color: #713bc7;
+              }
+
+              /* Image section */
+              .image-box1 {
+                flex: 1 1 400px;
+                max-width: 500px;
+                height: 400px;
+                border: 2px solid #ccc;
+                border-radius: 10px;
+                background-image: url("square.jpg"); /* replace with your image */
+                background-size: cover;
+                background-position: center;
+              }
+
+            
+            /* back button */
+            .custom2-btn {
+                display: inline-block;
+                background-color: #8e1590;
+                color: silver;
+                font-size: 22px;
+                padding: 12px 28px;
+                border-radius: 8px;
+                text-decoration: none;
+                text-align: center;
+                margin: 30px auto;
+                transition: all 0.3s ease;
+            }
+            .custom2-btn:hover {
+                background-color: #730b75;
+                color: black;
+            }
+            .button-wrapper {
+                text-align: center;
+                margin-bottom: 40px;
+            }
+
+
+            @media (max-width: 768px) {
+  .navbarrr a {
+    font-size: 18px;
+    padding: 6px;
+  }
+
+  .carddd {
+    padding: 15px;
+    font-size: 16px;
+  }
+
+  .content-text {
+    padding: 15px;
+    font-size: 15px;
+  }
+
+  .table_set {
+    font-size: 12px;
+    display: block;
+    overflow-x: auto;
+    white-space: nowrap;
+  }
+}
+
+
+
+    </style>
+  </head>
+  <body>
+    <div class="navbarrr">
+      <a href="index.html">HOME</a>
+      <a href="contact.html">CONTACT US</a>
+    </div>
+
+    <div class="containerrr">
+        <div class="texttt">
+            <h1><i>HOUSE VAASTU</i></h1>
+            <p>
+        House Vaastu plays a vital role in shaping the energy and
+        well-being of a home. Rooted in ancient Indian traditions, Vaastu Shastra emphasizes
+        the balance between the five elements—earth, water, fire, air, and space—and their
+        influence on human life. In a Vaastu-compliant house, the entrance is placed in the 
+        most auspicious direction, usually east or north, to welcome prosperity and positive 
+        energy. Rooms are arranged thoughtfully: the kitchen in the southeast (fire element), 
+        the master bedroom in the southwest (stability), and the prayer or meditation room in 
+        the northeast (spiritual growth). Even the positioning of furniture, water sources, 
+        and windows is considered to ensure harmony and health. By following these principles, 
+        House Vaastu not only enhances peace, relationships, and financial stability but also 
+        connects modern homes with timeless cosmic energy, making the living space a true sanctuary.
+            </p>
+        </div>
+        <div class="image-box1"></div>
+        </div>
+      <!-- Back Button -->
+        <div class="button-wrapper">
+            <a href="index.html" class="custom2-btn">⬅ Back to Home</a>
+        </div>
+    </div>
+  </body>
+</html>
